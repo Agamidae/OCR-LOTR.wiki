@@ -19,13 +19,13 @@ Consider making a new playset so you can switch to the normal version of the gam
 
 # Download links:
 
-[This mod on Steam]()
+[This mod on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3146667295)
 
-[Manual Github download, select the latest release](https://github.com/Agamidae/OCR-LOTR/releases)
+[Manual Github download](https://github.com/Agamidae/OCR-LOTR/archive/refs/tags/v1.0.1.zip) from Releases page
 
 [LOTR on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)
 
-[Manual LOTR download](https://1drv.ms/u/s!Aj4w6fvfJr1_lRGAKcHStncIuaxr?e=mgVmtY)
+[Manual LOTR download](https://1drv.ms/u/s!Aj4w6fvfJr1_lRGAKcHStncIuaxr?e=mgVmtY) from One Drive
 
 [OCR Support on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2848213069)
 
