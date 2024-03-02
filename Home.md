@@ -25,7 +25,7 @@ Consider making a new playset so you can switch to the normal version of the gam
 
 [LOTR on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2291024373)
 
-[Manual LOTR download](https://1drv.ms/u/s!Aj4w6fvfJr1_lRGAKcHStncIuaxr?e=mgVmtY) from One Drive
+[Manual LOTR download](https://drive.google.com/file/d/11EGA5GwfY-1AwTXtQ38qslcXm1_loT87/view?usp=sharing) from Google Drive
 
 [OCR Support on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2848213069)
 
